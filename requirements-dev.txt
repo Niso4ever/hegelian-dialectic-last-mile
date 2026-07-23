@@ -1,0 +1,9 @@
+# Development / testing extras for Last Mile
+pytest>=8.0
+# For type checking / formatting if desired
+# ruff
+# mypy
+
+# Reproducibility recommendation:
+# Prefer `uv sync` or `pip-compile` over loose requirements.
+# Example: uv pip compile requirements.txt -o requirements.lock

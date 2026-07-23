@@ -1,0 +1,11 @@
+---
+name: verified_facts__phase-2-verification-social-media-liability
+section: verified_facts
+description: Phase-2 verification: social media liability?
+domain: Phase-2 verification: social media liability?
+question: Phase-2 verification: social media liability?
+created: 2026-07-06T06:29:34+00:00
+type: dialectic-insight
+---
+
+[DEMO] Example grounded fact (a tier/number) confirmed 2026.

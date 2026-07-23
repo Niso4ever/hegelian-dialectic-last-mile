@@ -1,0 +1,79 @@
+{
+  "created": "2026-06-21T05:48:25+00:00",
+  "model": "claude-opus-4-7",
+  "judge_model": "gemini-3.1-pro-preview",
+  "demo_mode": true,
+  "pass_threshold": 12,
+  "n_cases": 4,
+  "n_scored": 4,
+  "n_passed": 4,
+  "pass_rate": 1.0,
+  "mean_total": 15.0,
+  "dimension_means": {
+    "binding_constraint_capture": 4.0,
+    "verdict_decisiveness": 4.0,
+    "groundedness": 3.0,
+    "coverage": 4.0
+  },
+  "dimension_mins": {
+    "binding_constraint_capture": 4,
+    "verdict_decisiveness": 4,
+    "groundedness": 3,
+    "coverage": 4
+  },
+  "cases": [
+    {
+      "case_id": "egypt-s-gargoub-special-economic-zone-positioned",
+      "question": "\"Egypt's Gargoub Special Economic Zone should be positioned as a strategic AI compute corridor for U.S. hyperscalers (AWS, Google, Microsoft, Oracle) by exploiting three converging pressure points:",
+      "scored": true,
+      "binding_constraint_capture": 4,
+      "verdict_decisiveness": 4,
+      "groundedness": 3,
+      "coverage": 4,
+      "total": 15,
+      "passed": true,
+      "verdict_preview": "[DEMO] CONDITIONAL — proceed only if the structural safety net is secured first; otherwise NO-GO.",
+      "error": ""
+    },
+    {
+      "case_id": "else-might-have-influence-u-s-current-administra",
+      "question": "who else might have an  Influence in U.S current administration office",
+      "scored": true,
+      "binding_constraint_capture": 4,
+      "verdict_decisiveness": 4,
+      "groundedness": 3,
+      "coverage": 4,
+      "total": 15,
+      "passed": true,
+      "verdict_preview": "[DEMO] CONDITIONAL — proceed only if the structural safety net is secured first; otherwise NO-GO.",
+      "error": ""
+    },
+    {
+      "case_id": "locating-microsoft-ai-data-center-gargoub-sez-eg",
+      "question": "Locating a Microsoft AI data center at  Gargoub SEZ on Egypt's North Coast serves U.S. strategic interest by anchoring  AI infrastructure in MENA ahead of Chinese influence, while hedging against Gulf instability from the Iran conflict. How to present Gargoub as a perfect node to host and  strengthen U.S. control  over the AI supply chain before China took over . Target audience : the U.S. National Security Council Constrain :",
+      "scored": true,
+      "binding_constraint_capture": 4,
+      "verdict_decisiveness": 4,
+      "groundedness": 3,
+      "coverage": 4,
+      "total": 15,
+      "passed": true,
+      "verdict_preview": "[DEMO] CONDITIONAL — proceed only if the structural safety net is secured first; otherwise NO-GO.",
+      "error": ""
+    },
+    {
+      "case_id": "u-s-current-admin-office-designated-high-robe-le",
+      "question": "who is the U.S current admin office is designated as a high robe leader with geopolitical lens and can impact MS descions leader , to push them to have AI hypersacler in Gargoup Example : the recnt U,S vISIT TO cHINA with A 30 TOP TIER bUSINESS MEN ceo'S WHO brought them to the table ? list 5 enetities at least",
+      "scored": true,
+      "binding_constraint_capture": 4,
+      "verdict_decisiveness": 4,
+      "groundedness": 3,
+      "coverage": 4,
+      "total": 15,
+      "passed": true,
+      "verdict_preview": "[DEMO] CONDITIONAL — proceed only if the structural safety net is secured first; otherwise NO-GO.",
+      "error": ""
+    }
+  ],
+  "regressions": []
+}
